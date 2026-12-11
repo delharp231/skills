@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/((?!_astro/).*)",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</sitemap-index.xml>; rel=\"sitemap\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </rss.xml>; rel=\"alternate\"; type=\"application/rss+xml\""
+        }
+      ]
+    }
+  ]
+}
